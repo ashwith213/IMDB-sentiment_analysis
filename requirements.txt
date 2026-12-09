@@ -1,0 +1,11 @@
+# Core data handling
+pandas>=2.0
+
+# Natural-language preprocessing
+nltk>=3.8
+
+# Feature extraction and data splitting
+scikit-learn>=1.3
+
+# RNN model training
+torch>=2.0
